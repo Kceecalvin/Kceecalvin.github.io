@@ -1,14 +1,16 @@
 import Link from "next/link";
 import { ArrowUpRight, ArrowUp } from "lucide-react";
 import { profile } from "@/lib/data";
+import BrandLogo from "@/components/BrandLogo";
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="wrap">
         <div className="footer-top">
           <div>
-            <Link href="/" className="footer-brand">
-              caldev<span>↗</span>
+            <Link href="/" className="footer-brand" aria-label="Cal Dev home">
+              <BrandLogo />
+              <span className="footer-brand-name">Cal Dev</span>
             </Link>
             <p>Thoughtful design. Useful software.</p>
             <span className="mono">
@@ -41,11 +43,11 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-wordmark" aria-hidden="true">
-          <span>caldev</span>
+          <span>cal dev</span>
           <span>✳</span>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Kencalvin Mwenda · CALDEV</span>
+          <span>© {new Date().getFullYear()} Cal Dev · Kencalvin Mwenda</span>
           <span>Made with care, down to the details.</span>
           <a href="#top">
             Back to top <ArrowUp size={14} aria-hidden="true" />

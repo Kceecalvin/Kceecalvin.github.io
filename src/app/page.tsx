@@ -51,12 +51,12 @@ export default function Home() {
         <div className="studio-topline">
           <span>
             <span className="status-dot" />
-            INDEPENDENT DESIGN & DEVELOPMENT
+            DESIGN & DEVELOPMENT COMPANY
           </span>
           <span>NAIROBI, KENYA / A WORLD OF POSSIBILITIES</span>
         </div>
         <h1 className="studio-wordmark" id="studio-title">
-          <span>CALDEV</span>
+          <span>CAL DEV</span>
           <span className="wordmark-flower" aria-hidden="true">
             ✳
           </span>
@@ -200,14 +200,14 @@ export default function Home() {
         <Reveal className="portrait-frame">
           <Image
             src="/assets/founder.jpg"
-            alt="Kencalvin Mwenda, the developer behind CALDEV"
+            alt="Kencalvin Mwenda, the developer behind Cal Dev"
             width={720}
             height={1280}
             sizes="(max-width:760px) 90vw, 38vw"
           />
           <div className="portrait-caption">
             <span>Kencalvin Mwenda</span>
-            <span className="mono">THE PERSON BEHIND CALDEV ↗</span>
+            <span className="mono">THE PERSON BEHIND CAL DEV ↗</span>
           </div>
           <span className="portrait-sticker" aria-hidden="true">
             Ideas.
@@ -234,8 +234,9 @@ export default function Home() {
             behind it, and how the whole experience feels on a phone.
           </p>
           <p>
-            CALDEV is where I bring that work together: websites, product
-            interfaces, engineering experiments and notes from the process.
+            Cal Dev is my development company, where I design and build
+            websites, web applications and connected systems. This is where I
+            share that work, engineering experiments and notes from the process.
           </p>
           <div className="stack-list">
             <div>

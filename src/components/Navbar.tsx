@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { motion, useScroll } from "framer-motion";
+import BrandLogo from "@/components/BrandLogo";
 const links = [
   { href: "/work", label: "Work" },
   { href: "/#about", label: "About" },
@@ -34,14 +35,12 @@ export default function Navbar() {
         <Link
           className="brand"
           href="/"
-          aria-label="CALDEV home"
+          aria-label="Cal Dev home"
           onClick={() => setOpen(false)}
         >
-          <span className="brand-symbol" aria-hidden="true">
-            c<span>↗</span>
-          </span>
-          <span>
-            cal<span className="accent">dev</span>
+          <BrandLogo />
+          <span className="brand-name">
+            Cal <span className="accent">Dev</span>
             <small>DESIGN + DEVELOPMENT</small>
           </span>
         </Link>

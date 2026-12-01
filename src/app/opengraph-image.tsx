@@ -1,8 +1,12 @@
 import { ImageResponse } from "next/og";
-export const alt = "CALDEV — Kencalvin Mwenda. A little different. By design.";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+
+export const alt = "Cal Dev — Kencalvin Mwenda’s development company.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export default function Image() {
+export default async function Image() {
+  const logo = await readFile(join(process.cwd(), "public/assets/cal-dev-logo.jpeg"));
   return new ImageResponse(
     <div
       style={{
@@ -25,7 +29,7 @@ export default function Image() {
           color: "#536582",
         }}
       >
-        <span>INDEPENDENT DESIGN & DEVELOPMENT</span>
+        <span>DESIGN & DEVELOPMENT COMPANY</span>
         <span>NAIROBI, KENYA</span>
       </div>
       <div
@@ -38,29 +42,34 @@ export default function Image() {
       >
         <span
           style={{
-            fontSize: 191,
+            fontSize: 155,
             fontWeight: 700,
-            letterSpacing: -14,
+            letterSpacing: -10,
             color: "#294fdf",
             lineHeight: 1.2,
           }}
         >
-          CALDEV
+          CAL DEV
         </span>
         <div
           style={{
             display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-            width: 145,
-            height: 145,
-            borderRadius: 80,
-            background: "#e2f39a",
-            fontSize: 100,
-            color: "#172748",
+            position: "relative",
+            width: 175,
+            height: 135,
+            overflow: "hidden",
+            borderRadius: 14,
+            background: "#f7f7f7",
           }}
         >
-          +
+          {/* The original image sits inside a display viewport; its artwork is unchanged. */}
+          <img
+            src={`data:image/jpeg;base64,${logo.toString("base64")}`}
+            alt=""
+            width={300}
+            height={264}
+            style={{ position: "absolute", left: -62, top: -91 }}
+          />
         </div>
       </div>
       <div
@@ -84,7 +93,7 @@ export default function Image() {
           color: "#536582",
         }}
       >
-        <span>Kencalvin Mwenda / CALDEV</span>
+        <span>Kencalvin Mwenda / Cal Dev</span>
         <span>Websites. Products. Thoughtful details.</span>
       </div>
     </div>,

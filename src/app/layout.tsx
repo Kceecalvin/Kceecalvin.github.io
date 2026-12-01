@@ -15,17 +15,17 @@ const sans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://cal-dev.me"),
   title: {
-    default: "CALDEV — Kencalvin Mwenda · Design & Development",
-    template: "%s | CALDEV",
+    default: "Cal Dev — Design & Development by Kencalvin Mwenda",
+    template: "%s | Cal Dev",
   },
   description:
-    "Kencalvin Mwenda builds thoughtful websites, useful web applications and connected digital experiences. Explore selected work, engineering notes and ways to collaborate.",
+    "Cal Dev is Kencalvin Mwenda’s development company, building thoughtful websites, useful web applications and connected systems. Explore the work and start a project.",
   openGraph: {
     type: "website",
-    siteName: "CALDEV",
-    title: "CALDEV — A little different. By design.",
+    siteName: "Cal Dev",
+    title: "Cal Dev — A little different. By design.",
     description:
-      "Selected work by Kencalvin Mwenda. Design, web development and systems.",
+      "Cal Dev, the development company by Kencalvin Mwenda. Websites, web applications and connected systems.",
   },
   twitter: { card: "summary_large_image" },
 };

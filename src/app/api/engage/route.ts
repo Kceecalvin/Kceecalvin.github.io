@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
   });
   try {
     await transport.sendMail({
-      from: { name: "CALDEV Portfolio", address: user },
+      from: { name: "Cal Dev", address: user },
       to: process.env.CONTACT_TO_EMAIL || user,
       replyTo: { name: result.data.name, address: result.data.email },
       subject: `New project enquiry: ${result.data.type}`,

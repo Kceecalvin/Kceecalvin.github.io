@@ -14,7 +14,7 @@ export default function Profile() {
     <section className="wrap profile-page section">
       <div className="profile-heading">
         <div>
-          <span className="label">THE PERSON BEHIND CALDEV</span>
+          <span className="label">THE PERSON BEHIND CAL DEV</span>
           <h1>
             Kencalvin
             <br />
